@@ -4,8 +4,8 @@ The durable record of agreed decisions and evidence. [LEARNING.md](LEARNING.md) 
 
 ## Current stage
 
-- Stage: Improve — Layout A chosen; the change from the review is built.
-- Next small decision: the classmate repeats the task in Layout A.
+- Stage: Done — Layout A published at https://bao2190.github.io/ after research, plan, build, review and improve.
+- Next small decision: none open. Later ideas: Power BI project from the reflection's next step.
 
 ## RESEARCH — owner's work, done before this repository
 
