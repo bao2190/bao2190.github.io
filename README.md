@@ -1,12 +1,12 @@
 # Benjamin Odhiambo — portfolio
 
-> **Status:** Research, Plan and Build done; two layouts published for comparison. Waiting on a classmate review. Decisions are in [SPEC.md](SPEC.md); the learning record is in [LEARNING.md](LEARNING.md).
+> **Status:** Layout A chosen after a classmate review; Improve change (Contact section) built. Decisions are in [SPEC.md](SPEC.md); the learning record is in [LEARNING.md](LEARNING.md).
 
 My portfolio, published at **https://bao2190.github.io/**. It is aimed at Business Analyst internships (with IT support second) and shows two case studies — [The Forever Tee](https://github.com/bao2190/IS117-Brand-Studio) and [Just Sneaks](https://github.com/bao2190/just-sneaks) — plus a résumé draft and links to my LinkedIn and GitHub.
 
 Two layouts with the same content are built for comparison:
 
-- **Layout A** (`index.html`): one scrolling page.
+- **Layout A** (`index.html`, the one I use): one scrolling page.
 - **Layout B** (`b.html`): a short home page linking to `work-forever-tee.html`, `work-just-sneaks.html` and `resume.html`.
 
 `research.html` and `plan.html` show how the site was planned. My career reflection stays private in Canvas.

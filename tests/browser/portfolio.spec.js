@@ -119,3 +119,24 @@ test("keyboard: the menu reaches the résumé with Tab and Enter", async ({
   await page.keyboard.press("Enter");
   await expect(page).toHaveURL(/#resume$/);
 });
+
+test("improve: the Contact menu link reaches LinkedIn and GitHub buttons", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page
+    .getByRole("navigation")
+    .getByRole("link", { name: "Contact" })
+    .click();
+  await expect(page).toHaveURL(/#contact$/);
+  const contact = page.locator("#contact");
+  await expect(
+    contact.getByRole("link", { name: "Connect on LinkedIn" }),
+  ).toHaveAttribute("href", LINKS.linkedin);
+  await expect(
+    contact.getByRole("link", { name: "GitHub: bao2190" }),
+  ).toHaveAttribute("href", LINKS.github);
+  await expect(
+    contact.getByRole("link", { name: "Connect on LinkedIn" }),
+  ).toBeInViewport();
+});
