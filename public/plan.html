@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="The plan for Benjamin Odhiambo's portfolio: user stories, checks, privacy and what to measure."
+    />
+    <title>Plan — Benjamin Odhiambo's portfolio</title>
+    <link rel="icon" href="assets/monogram.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand-name" href="index.html">Benjamin Odhiambo</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Layout A</a>
+        <a class="nav-link" href="b.html">Layout B</a>
+        <a class="nav-link" href="research.html">Research</a>
+        <a class="nav-link" href="plan.html" aria-current="page">Plan</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="section wrap" aria-labelledby="plan-title">
+        <p class="eyebrow">Portfolio plan</p>
+        <h1 id="plan-title">The plan</h1>
+        <p class="hero-summary">
+          Five stories, each with a check, built into both layouts.
+        </p>
+      </section>
+
+      <section class="section wrap" aria-labelledby="stories-title">
+        <p class="section-number">01 / User stories</p>
+        <h2 id="stories-title">Stories and checks</h2>
+        <section
+          class="table-scroll"
+          aria-label="User stories table"
+          tabindex="0"
+        >
+          <table class="data-table">
+            <caption>
+              Each story is checked in both layouts by an automated browser test
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Story</th>
+                <th scope="col">Who and why</th>
+                <th scope="col">Steps</th>
+                <th scope="col">Check</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">1. Name the target role</th>
+                <td>
+                  A recruiter wants to know what I'm applying for right away.
+                </td>
+                <td>Open either layout on a phone.</td>
+                <td>
+                  “Business Analyst internship” is in the first screen without
+                  scrolling.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">2. Find both case studies and my part</th>
+                <td>
+                  A recruiter wants to see what I built and what I did myself.
+                </td>
+                <td>Find The Forever Tee and Just Sneaks.</td>
+                <td>
+                  Each case study has a “My part” section that says what I
+                  decided and how AI helped.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">3. Open the code on a phone</th>
+                <td>A recruiter on a phone wants to check the real code.</td>
+                <td>
+                  On a 375px-wide screen, open a case study and press “View the
+                  code.”
+                </td>
+                <td>
+                  It goes to the right GitHub repository, and the page never
+                  scrolls sideways.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">4. Read the résumé</th>
+                <td>A recruiter wants my résumé in one tap.</td>
+                <td>Press “Read my résumé” at the top.</td>
+                <td>
+                  The résumé draft opens (Layout A: same page; Layout B: its own
+                  page). No email or phone number is published.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">5. Open profiles and all three repositories</th>
+                <td>
+                  A hiring manager wants my profiles and every repository.
+                </td>
+                <td>Find the profiles and code links.</td>
+                <td>
+                  LinkedIn, GitHub, and the T-shirt, group and portfolio
+                  repositories all link to the right addresses.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </section>
+
+      <section class="section wrap" aria-labelledby="checks-title">
+        <p class="section-number">02 / Checks and privacy</p>
+        <h2 id="checks-title">Keyboard, phone and private data</h2>
+        <h3>Keyboard</h3>
+        <p>
+          Every link and button is reachable with Tab and works with Enter.
+          Focus is always visible, and the skip link is the first stop.
+        </p>
+        <h3>Phone</h3>
+        <p>
+          At 375 pixels wide no page scrolls sideways, and buttons are big
+          enough to tap.
+        </p>
+        <h3>Private data</h3>
+        <p>
+          The site shows my city, LinkedIn and GitHub, but not my email, phone
+          number or street address. My career reflection stays private in Canvas
+          and is not in this site or its repository. No analytics or tracking is
+          installed.
+        </p>
+      </section>
+
+      <section class="section wrap" aria-labelledby="measure-title">
+        <p class="section-number">03 / Measure</p>
+        <h2 id="measure-title">One thing worth measuring</h2>
+        <p>
+          <strong>What:</strong> how many visitors open my résumé or my GitHub
+          links.
+        </p>
+        <p>
+          <strong>Tool:</strong> Fathom Analytics, a privacy-friendly tool, with
+          an event for each of those links. Planned only; not installed.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>Benjamin Odhiambo · <span id="year">2026</span></p>
+      <p>
+        How this site was made: <a href="research.html">Research</a> ·
+        <a href="plan.html">Plan</a> · <a href="index.html">Layout A</a> ·
+        <a href="b.html">Layout B</a>
+      </p>
+    </footer>
+  </body>
+</html>
